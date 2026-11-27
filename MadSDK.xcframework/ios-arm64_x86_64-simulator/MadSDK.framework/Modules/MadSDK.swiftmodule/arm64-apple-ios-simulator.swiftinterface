@@ -158,12 +158,29 @@ extension SwiftUICore.Image {
   @objc override dynamic public init()
   @objc deinit
 }
+extension Dispatch.DispatchWorkItem : MadSDK.Cancellable {
+}
 public protocol Cancellable {
   func cancel()
 }
 public struct NoOpCancellable : MadSDK.Cancellable {
   public init()
   public func cancel()
+}
+public struct InlineNativeContentContext {
+  public let id: Swift.String
+  public let contentType: Swift.String
+  public let eventDelegate: any MadSDK.InlineNativeContentEventDelegate
+}
+public enum InlineNativeContentEvent : Swift.Equatable {
+  case itemView(index: Swift.Int)
+  case itemClick(index: Swift.Int)
+  case addToCart(index: Swift.Int)
+  case removeFromCart(index: Swift.Int)
+  public static func == (a: MadSDK.InlineNativeContentEvent, b: MadSDK.InlineNativeContentEvent) -> Swift.Bool
+}
+public protocol InlineNativeContentEventDelegate : AnyObject {
+  func didEmit(_ event: MadSDK.InlineNativeContentEvent)
 }
 public enum NativeContentEvent : Swift.Equatable {
   case click
@@ -356,6 +373,7 @@ extension MadSDK.InlineAd.Event {
     case onBlockView(MadSDK.ClickoutInfo)
     case onCoverView(MadSDK.ClickoutInfo)
     case onSlideView(MadSDK.ClickoutInfo)
+    case onProductShelfEvent(MadSDK.ClickoutInfo, shelfId: Swift.String, event: MadSDK.InlineNativeContentEvent)
   }
 }
 extension MadSDK.InlineAd.Event {
@@ -405,6 +423,9 @@ extension MadSDK.MadsSDK {
   #endif
   #if compiler(>=5.3) && $NonescapableTypes
   public static func render(_ ad: MadSDK.InlineAd, inVC viewController: UIKit.UIViewController? = nil, configuration: MadSDK.InlineAdConfiguration? = nil, content: (any MadSDK.NativeContentEventDelegate) -> UIKit.UIView) -> UIKit.UIView
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_disfavoredOverload public static func render(_ ad: MadSDK.InlineAd, inVC viewController: UIKit.UIViewController? = nil, configuration: MadSDK.InlineAdConfiguration? = nil, nativeContent: (MadSDK.InlineNativeContentContext) -> UIKit.UIView?) -> UIKit.UIView
   #endif
   #if compiler(>=5.3) && $NonescapableTypes
   public static func showFullscreen(_ ad: MadSDK.InlineAd, inVC viewController: UIKit.UIViewController? = nil)
@@ -489,6 +510,9 @@ public struct InlineNamespace {
   #endif
   #if compiler(>=5.3) && $NonescapableTypes
   final public func view(for slot: MadSDK.AdSlot, in viewController: UIKit.UIViewController? = nil, configuration: MadSDK.InlineAdConfiguration? = nil, content: (any MadSDK.NativeContentEventDelegate) -> UIKit.UIView) -> UIKit.UIView?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_disfavoredOverload final public func view(for slot: MadSDK.AdSlot, in viewController: UIKit.UIViewController? = nil, configuration: MadSDK.InlineAdConfiguration? = nil, nativeContent: (MadSDK.InlineNativeContentContext) -> UIKit.UIView?) -> UIKit.UIView?
   #endif
   final public func cancel(slot: MadSDK.AdSlot)
   final public func cancelAll()
@@ -615,6 +639,14 @@ extension MadSDK.MadsSDK {
   #if compiler(>=5.3) && $NonescapableTypes
   @discardableResult
   public static func presentNativeModal(ad: MadSDK.InAppAdContentNative, configuration: MadSDK.NativeModalConfiguration = .init(), delegate: (any MadSDK.NativeModalDelegate)? = nil, from presenter: UIKit.UIViewController? = nil, content: (MadSDK.NativeModalHandle) -> UIKit.UIView) -> MadSDK.NativeModalHandle
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @discardableResult
+  public static func presentNativeModal(ad advertisement: MadSDK.InAppAdContentNative, configuration: MadSDK.NativeModalConfiguration = .init(), delegate: (any MadSDK.NativeModalDelegate)? = nil, embeddedIn host: UIKit.UIViewController, bottomAnchor: UIKit.NSLayoutYAxisAnchor? = nil, content: (MadSDK.NativeModalHandle) -> UIKit.UIViewController) -> MadSDK.NativeModalHandle
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @discardableResult
+  public static func presentNativeModal(ad advertisement: MadSDK.InAppAdContentNative, configuration: MadSDK.NativeModalConfiguration = .init(), delegate: (any MadSDK.NativeModalDelegate)? = nil, embeddedIn host: UIKit.UIViewController, bottomAnchor: UIKit.NSLayoutYAxisAnchor? = nil, content: (MadSDK.NativeModalHandle) -> UIKit.UIView) -> MadSDK.NativeModalHandle
   #endif
 }
 public struct NativeModalConfiguration {

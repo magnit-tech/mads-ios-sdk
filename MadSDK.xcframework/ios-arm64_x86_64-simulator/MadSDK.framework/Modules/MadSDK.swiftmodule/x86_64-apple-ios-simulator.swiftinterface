@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.2.1 effective-5.10 (swiftlang-6.2.1.4.8 clang-1700.4.4.1)
-// swift-module-flags: -target x86_64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name MadSDK
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.1
+// swift-compiler-version: Apple Swift version 6.4.2 effective-5.10 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)
+// swift-module-flags: -target x86_64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name MadSDK
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.2
 import AVFoundation
 import AdSupport
 import AppTrackingTransparency
@@ -19,198 +19,192 @@ import UniformTypeIdentifiers
 import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
-public enum MadSDKAsset : Swift.Sendable {
+public enum MadSDKAsset : Swift::Sendable {
   public enum Colors {
-    public enum Background : Swift.Sendable {
-      public static let primary: MadSDK.MadSDKColors
-      public static let secondary: MadSDK.MadSDKColors
+    public enum Background : Swift::Sendable {
+      public static let primary: MadSDK::MadSDKColors
+      public static let secondary: MadSDK::MadSDKColors
     }
-    public enum Border : Swift.Sendable {
-      public enum Primary : Swift.Sendable {
-        public static let `default`: MadSDK.MadSDKColors
-        public static let disabled: MadSDK.MadSDKColors
+    public enum Border : Swift::Sendable {
+      public enum Primary : Swift::Sendable {
+        public static let `default`: MadSDK::MadSDKColors
+        public static let disabled: MadSDK::MadSDKColors
       }
-      public enum Secondary : Swift.Sendable {
-        public static let `default`: MadSDK.MadSDKColors
-      }
-    }
-    public enum Button : Swift.Sendable {
-      public enum Background : Swift.Sendable {
-        public static let primary: MadSDK.MadSDKColors
-        public static let secondary: MadSDK.MadSDKColors
+      public enum Secondary : Swift::Sendable {
+        public static let `default`: MadSDK::MadSDKColors
       }
     }
-    public enum Divider : Swift.Sendable {
-      public static let primary: MadSDK.MadSDKColors
-      public static let secondary: MadSDK.MadSDKColors
-    }
-    public enum Grabber : Swift.Sendable {
-      public static let handle: MadSDK.MadSDKColors
-    }
-    public enum Icon : Swift.Sendable {
-      public static let invertPrimary: MadSDK.MadSDKColors
-      public static let muted: MadSDK.MadSDKColors
-      public static let primary: MadSDK.MadSDKColors
-      public static let secondary: MadSDK.MadSDKColors
-      public static let tertiary: MadSDK.MadSDKColors
-    }
-    public enum Label : Swift.Sendable {
-      public static let backgroundBanner: MadSDK.MadSDKColors
-      public static let backgroundDark: MadSDK.MadSDKColors
-      public static let textBanner: MadSDK.MadSDKColors
-    }
-    public enum Overlay : Swift.Sendable {
-      public static let `default`: MadSDK.MadSDKColors
-    }
-    public enum Sliderdots : Swift.Sendable {
-      public static let `default`: MadSDK.MadSDKColors
-      public static let selected: MadSDK.MadSDKColors
-    }
-    public enum Surface : Swift.Sendable {
-      public enum Intense : Swift.Sendable {
-        public static let `default`: MadSDK.MadSDKColors
-        public static let disabled: MadSDK.MadSDKColors
-        public static let pressed: MadSDK.MadSDKColors
-      }
-      public enum Muted : Swift.Sendable {
-        public static let `default`: MadSDK.MadSDKColors
-        public static let pressed: MadSDK.MadSDKColors
-      }
-      public enum Primary : Swift.Sendable {
-        public static let `default`: MadSDK.MadSDKColors
-        public static let pressed: MadSDK.MadSDKColors
-      }
-      public enum Subdued : Swift.Sendable {
-        public static let `default`: MadSDK.MadSDKColors
+    public enum Button : Swift::Sendable {
+      public enum Background : Swift::Sendable {
+        public static let primary: MadSDK::MadSDKColors
+        public static let secondary: MadSDK::MadSDKColors
       }
     }
-    public enum Text : Swift.Sendable {
-      public static let accent: MadSDK.MadSDKColors
-      public enum Invert : Swift.Sendable {
-        public static let primary: MadSDK.MadSDKColors
-        public static let secondary: MadSDK.MadSDKColors
+    public enum Divider : Swift::Sendable {
+      public static let primary: MadSDK::MadSDKColors
+      public static let secondary: MadSDK::MadSDKColors
+    }
+    public enum Grabber : Swift::Sendable {
+      public static let handle: MadSDK::MadSDKColors
+    }
+    public enum Icon : Swift::Sendable {
+      public static let invertPrimary: MadSDK::MadSDKColors
+      public static let muted: MadSDK::MadSDKColors
+      public static let primary: MadSDK::MadSDKColors
+      public static let secondary: MadSDK::MadSDKColors
+      public static let tertiary: MadSDK::MadSDKColors
+    }
+    public enum Label : Swift::Sendable {
+      public static let backgroundBanner: MadSDK::MadSDKColors
+      public static let backgroundDark: MadSDK::MadSDKColors
+      public static let textBanner: MadSDK::MadSDKColors
+    }
+    public enum Overlay : Swift::Sendable {
+      public static let `default`: MadSDK::MadSDKColors
+    }
+    public enum Sliderdots : Swift::Sendable {
+      public static let `default`: MadSDK::MadSDKColors
+      public static let selected: MadSDK::MadSDKColors
+    }
+    public enum Surface : Swift::Sendable {
+      public enum Intense : Swift::Sendable {
+        public static let `default`: MadSDK::MadSDKColors
+        public static let disabled: MadSDK::MadSDKColors
+        public static let pressed: MadSDK::MadSDKColors
       }
-      public static let primary: MadSDK.MadSDKColors
-      public static let secondary: MadSDK.MadSDKColors
-      public static let tertiary: MadSDK.MadSDKColors
+      public enum Muted : Swift::Sendable {
+        public static let `default`: MadSDK::MadSDKColors
+        public static let pressed: MadSDK::MadSDKColors
+      }
+      public enum Primary : Swift::Sendable {
+        public static let `default`: MadSDK::MadSDKColors
+        public static let pressed: MadSDK::MadSDKColors
+      }
+      public enum Subdued : Swift::Sendable {
+        public static let `default`: MadSDK::MadSDKColors
+      }
+    }
+    public enum Text : Swift::Sendable {
+      public static let accent: MadSDK::MadSDKColors
+      public enum Invert : Swift::Sendable {
+        public static let primary: MadSDK::MadSDKColors
+        public static let secondary: MadSDK::MadSDKColors
+      }
+      public static let primary: MadSDK::MadSDKColors
+      public static let secondary: MadSDK::MadSDKColors
+      public static let tertiary: MadSDK::MadSDKColors
     }
   }
   public enum Images {
-    public enum Base20 : Swift.Sendable {
-      public static let rightSmallCorner: MadSDK.MadSDKImages
-      public static let soundOff: MadSDK.MadSDKImages
-      public static let soundOn: MadSDK.MadSDKImages
+    public enum Base20 : Swift::Sendable {
+      public static let rightSmallCorner: MadSDK::MadSDKImages
+      public static let soundOff: MadSDK::MadSDKImages
+      public static let soundOn: MadSDK::MadSDKImages
     }
-    public enum Base24 : Swift.Sendable {
-      public static let close: MadSDK.MadSDKImages
-      public static let rightArrow: MadSDK.MadSDKImages
-      public static let soundOff: MadSDK.MadSDKImages
-      public static let soundOn: MadSDK.MadSDKImages
+    public enum Base24 : Swift::Sendable {
+      public static let close: MadSDK::MadSDKImages
+      public static let rightArrow: MadSDK::MadSDKImages
+      public static let soundOff: MadSDK::MadSDKImages
+      public static let soundOn: MadSDK::MadSDKImages
     }
-    public static let check: MadSDK.MadSDKImages
-    public static let copy: MadSDK.MadSDKImages
+    public static let check: MadSDK::MadSDKImages
+    public static let copy: MadSDK::MadSDKImages
   }
 }
-@_hasMissingDesignatedInitializers final public class MadSDKColors : Swift.Sendable {
-  final public let name: Swift.String
-  public typealias Color = UIKit.UIColor
+@_hasMissingDesignatedInitializers final public class MadSDKColors : Swift::Sendable {
+  final public let name: Swift::String
+  public typealias Color = UIKit::UIColor
   @available(iOS 11.0, tvOS 11.0, watchOS 4.0, macOS 10.13, visionOS 1.0, *)
-  final public var color: MadSDK.MadSDKColors.Color {
+  final public var color: MadSDK::MadSDKColors.MadSDK::Color {
     get
   }
   @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, visionOS 1.0, *)
-  final public var swiftUIColor: SwiftUICore.Color {
+  final public var swiftUIColor: SwiftUICore::Color {
     get
   }
   @objc deinit
 }
-extension UIKit.UIColor {
-  #if compiler(>=5.3) && $NonescapableTypes
+extension UIKit::UIColor {
   @available(iOS 11.0, tvOS 11.0, watchOS 4.0, macOS 10.13, visionOS 1.0, *)
-  convenience public init?(asset: MadSDK.MadSDKColors)
-  #endif
+  convenience public init?(asset: MadSDK::MadSDKColors)
 }
 @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, visionOS 1.0, *)
-extension SwiftUICore.Color {
-  public init(asset: MadSDK.MadSDKColors)
+extension SwiftUICore::Color {
+  public init(asset: MadSDK::MadSDKColors)
 }
-public struct MadSDKImages : Swift.Sendable {
-  public let name: Swift.String
-  public typealias Image = UIKit.UIImage
-  public var image: MadSDK.MadSDKImages.Image {
+public struct MadSDKImages : Swift::Sendable {
+  public let name: Swift::String
+  public typealias Image = UIKit::UIImage
+  public var image: MadSDK::MadSDKImages.MadSDK::Image {
     get
   }
   @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, visionOS 1.0, *)
-  public var swiftUIImage: SwiftUICore.Image {
+  public var swiftUIImage: SwiftUICore::Image {
     get
   }
 }
 @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, visionOS 1.0, *)
-extension SwiftUICore.Image {
-  public init(asset: MadSDK.MadSDKImages)
-  public init(asset: MadSDK.MadSDKImages, label: SwiftUICore.Text)
-  public init(decorative asset: MadSDK.MadSDKImages)
+extension SwiftUICore::Image {
+  public init(asset: MadSDK::MadSDKImages)
+  public init(asset: MadSDK::MadSDKImages, label: SwiftUICore::Text)
+  public init(decorative asset: MadSDK::MadSDKImages)
 }
-@_inheritsConvenienceInitializers @objc public class MadSDKResources : ObjectiveC.NSObject {
-  @objc public class var bundle: Foundation.Bundle {
+@_inheritsConvenienceInitializers @objc public class MadSDKResources : ObjectiveC::NSObject {
+  @objc public class var bundle: Foundation::Bundle {
     @objc get
   }
   @objc override dynamic public init()
   @objc deinit
 }
-extension Dispatch.DispatchWorkItem : MadSDK.Cancellable {
+extension Dispatch::DispatchWorkItem : MadSDK::Cancellable {
 }
 public protocol Cancellable {
   func cancel()
 }
-public struct NoOpCancellable : MadSDK.Cancellable {
+public struct NoOpCancellable : MadSDK::Cancellable {
   public init()
   public func cancel()
 }
 public struct InlineNativeContentContext {
-  public let id: Swift.String
-  public let contentType: Swift.String
-  public let eventDelegate: any MadSDK.InlineNativeContentEventDelegate
+  public let id: Swift::String
+  public let contentType: Swift::String
+  public let eventDelegate: any MadSDK::InlineNativeContentEventDelegate
 }
-public enum InlineNativeContentEvent : Swift.Equatable {
-  case itemView(index: Swift.Int)
-  case itemClick(index: Swift.Int)
-  case addToCart(index: Swift.Int)
-  case removeFromCart(index: Swift.Int)
-  public static func == (a: MadSDK.InlineNativeContentEvent, b: MadSDK.InlineNativeContentEvent) -> Swift.Bool
+public enum InlineNativeContentEvent : Swift::Equatable {
+  case itemView(index: Swift::Int)
+  case itemClick(index: Swift::Int)
+  case addToCart(index: Swift::Int)
+  case removeFromCart(index: Swift::Int)
+  public static func == (a: MadSDK::InlineNativeContentEvent, b: MadSDK::InlineNativeContentEvent) -> Swift::Bool
 }
 public protocol InlineNativeContentEventDelegate : AnyObject {
-  func didEmit(_ event: MadSDK.InlineNativeContentEvent)
+  func didEmit(_ event: MadSDK::InlineNativeContentEvent)
 }
-public enum NativeContentEvent : Swift.Equatable {
+public enum NativeContentEvent : Swift::Equatable {
   case click
-  case itemClick(index: Swift.Int)
-  public static func == (a: MadSDK.NativeContentEvent, b: MadSDK.NativeContentEvent) -> Swift.Bool
+  case itemClick(index: Swift::Int)
+  public static func == (a: MadSDK::NativeContentEvent, b: MadSDK::NativeContentEvent) -> Swift::Bool
 }
 public protocol NativeContentEventDelegate : AnyObject {
-  func didEmit(_ event: MadSDK.NativeContentEvent)
+  func didEmit(_ event: MadSDK::NativeContentEvent)
 }
-@_Concurrency.MainActor public protocol MadsImageLoader {
-  @_Concurrency.MainActor func isCached(_ url: Foundation.URL) -> Swift.Bool
-  #if compiler(>=5.3) && $NonescapableTypes
+@_Concurrency::MainActor public protocol MadsImageLoader {
+  @_Concurrency::MainActor func isCached(_ url: Foundation::URL) -> Swift::Bool
   @discardableResult
-  @_Concurrency.MainActor func loadImage(_ url: Foundation.URL, priority: Swift.Float, completion: @escaping (Swift.Result<UIKit.UIImage, any Swift.Error>) -> Swift.Void) -> (any MadSDK.Cancellable)?
-  #endif
-  @_Concurrency.MainActor func prefetch(_ urls: [Foundation.URL], completion: @escaping () -> Swift.Void) -> any MadSDK.Cancellable
-  #if compiler(>=5.3) && $NonescapableTypes
+  @_Concurrency::MainActor func loadImage(_ url: Foundation::URL, priority: Swift::Float, completion: @escaping (Swift::Result<UIKit::UIImage, any Swift::Error>) -> Swift::Void) -> (any MadSDK::Cancellable)?
+  @_Concurrency::MainActor func prefetch(_ urls: [Foundation::URL], completion: @escaping () -> Swift::Void) -> any MadSDK::Cancellable
   @discardableResult
-  @_Concurrency.MainActor func setImage(on imageView: UIKit.UIImageView, url: Foundation.URL, placeholder: UIKit.UIImage?, options: [MadSDK.MadsImageLoadingOption], completion: ((Swift.Bool) -> Swift.Void)?) -> (any MadSDK.Cancellable)?
-  #endif
+  @_Concurrency::MainActor func setImage(on imageView: UIKit::UIImageView, url: Foundation::URL, placeholder: UIKit::UIImage?, options: [MadSDK::MadsImageLoadingOption], completion: ((Swift::Bool) -> Swift::Void)?) -> (any MadSDK::Cancellable)?
 }
 public enum MadsImageLoadingOption {
-  case transition(MadSDK.MadsImageTransition)
-  case priority(Swift.Float)
+  case transition(MadSDK::MadsImageTransition)
+  case priority(Swift::Float)
   case backgroundDecode
   case keepCurrentImageWhileLoading
 }
 public enum MadsImageTransition {
   case none
-  case fade(Foundation.TimeInterval)
+  case fade(Foundation::TimeInterval)
 }
 public enum CommonIdentifiers {
   public enum BottomSheet {
@@ -218,15 +212,15 @@ public enum CommonIdentifiers {
   public enum AdInfo {
   }
   public enum InApp {
-    public static let popupView: Swift.String
-    public static let headerImage: Swift.String
-    public static let title: Swift.String
-    public static let subtitle: Swift.String
-    public static let button: Swift.String
+    public static let popupView: Swift::String
+    public static let headerImage: Swift::String
+    public static let title: Swift::String
+    public static let subtitle: Swift::String
+    public static let button: Swift::String
   }
   public enum Inline {
     public enum Banner {
-      public static let muteButton: Swift.String
+      public static let muteButton: Swift::String
       public enum Overlay {
       }
     }
@@ -240,443 +234,393 @@ public enum CommonIdentifiers {
   public enum MultiFormat {
   }
 }
-extension MadSDK.InAppAd {
+extension MadSDK::InAppAd {
   public enum Action {
-    case onUrlClicked(info: MadSDK.InAppInfo, url: Swift.String)
-    case onPromocodeCopy(info: MadSDK.InAppInfo, promocode: Swift.String)
+    case onUrlClicked(info: MadSDK::InAppInfo, url: Swift::String)
+    case onPromocodeCopy(info: MadSDK::InAppInfo, promocode: Swift::String)
   }
 }
-extension MadSDK.InAppAd {
+extension MadSDK::InAppAd {
   public enum Event {
-    case onCreativeView(MadSDK.InAppInfo)
-    case onCreativeFailedToShow(MadSDK.InAppInfo)
-    case onCreativeDismissed(info: MadSDK.InAppInfo, type: MadSDK.InAppAd.Event.DismissType)
-    public enum DismissType : Swift.String {
+    case onCreativeView(MadSDK::InAppInfo)
+    case onCreativeFailedToShow(MadSDK::InAppInfo)
+    case onCreativeDismissed(info: MadSDK::InAppInfo, type: MadSDK::InAppAd.MadSDK::Event.MadSDK::DismissType)
+    public enum DismissType : Swift::String {
       case close
       case closeSwipe
       case closeOutsideClick
-      #if compiler(>=5.3) && $NonescapableTypes
-      public init?(rawValue: Swift.String)
-      #endif
-      public typealias RawValue = Swift.String
-      public var rawValue: Swift.String {
+      public init?(rawValue: Swift::String)
+      public typealias RawValue = Swift::String
+      public var rawValue: Swift::String {
         get
       }
     }
   }
 }
-extension MadSDK.InAppAd {
-  final public var events: _Concurrency.AsyncStream<MadSDK.InAppAd.Event> {
+extension MadSDK::InAppAd {
+  final public var events: _Concurrency::AsyncStream<MadSDK::InAppAd.MadSDK::Event> {
     get
   }
-  final public var actions: _Concurrency.AsyncStream<MadSDK.InAppAd.Action> {
+  final public var actions: _Concurrency::AsyncStream<MadSDK::InAppAd.MadSDK::Action> {
     get
   }
 }
 public protocol InAppAdDelegate : AnyObject {
-  func inAppAd(_ ad: MadSDK.InAppAd, didEmit event: MadSDK.InAppAd.Event)
-  func inAppAd(_ ad: MadSDK.InAppAd, didEmit action: MadSDK.InAppAd.Action)
+  func inAppAd(_ ad: MadSDK::InAppAd, didEmit event: MadSDK::InAppAd.MadSDK::Event)
+  func inAppAd(_ ad: MadSDK::InAppAd, didEmit action: MadSDK::InAppAd.MadSDK::Action)
 }
 @_hasMissingDesignatedInitializers final public class InAppAd {
-  weak final public var delegate: (any MadSDK.InAppAdDelegate)?
+  weak final public var delegate: (any MadSDK::InAppAdDelegate)?
   @objc deinit
 }
-extension MadSDK.MadsSDK {
-  #if compiler(>=5.3) && $NonescapableTypes
-  public static func showInAppAd(_ ad: MadSDK.InAppAd, inVC viewController: UIKit.UIViewController? = nil)
-  #endif
+extension MadSDK::MadsSDK {
+  public static func showInAppAd(_ ad: MadSDK::InAppAd, inVC viewController: UIKit::UIViewController? = nil)
 }
 public enum InAppAdContent {
-  case sdk(MadSDK.InAppAd)
-  case native(MadSDK.InAppAdContentNative)
+  case sdk(MadSDK::InAppAd)
+  case native(MadSDK::InAppAdContentNative)
 }
-public struct InAppAdContentNative : Swift.Equatable {
-  public let modalId: Swift.String
-  public let adInfo: MadSDK.InAppInfo
-  public let displayOptions: MadSDK.InAppAdContentNative.DisplayOptions?
-  #if compiler(>=5.3) && $NonescapableTypes
-  public init(modalId: Swift.String, adInfo: MadSDK.InAppInfo, displayOptions: MadSDK.InAppAdContentNative.DisplayOptions? = nil)
-  #endif
-  public struct DisplayOptions : Swift.Equatable {
-    public let backgroundColor: Swift.String
-    public let cornerRadius: CoreFoundation.CGFloat
-    public init(backgroundColor: Swift.String, cornerRadius: CoreFoundation.CGFloat)
-    public static func == (a: MadSDK.InAppAdContentNative.DisplayOptions, b: MadSDK.InAppAdContentNative.DisplayOptions) -> Swift.Bool
+public struct InAppAdContentNative : Swift::Equatable {
+  public let modalId: Swift::String
+  public let adInfo: MadSDK::InAppInfo
+  public let displayOptions: MadSDK::InAppAdContentNative.MadSDK::DisplayOptions?
+  public init(modalId: Swift::String, adInfo: MadSDK::InAppInfo, displayOptions: MadSDK::InAppAdContentNative.MadSDK::DisplayOptions? = nil)
+  public struct DisplayOptions : Swift::Equatable {
+    public let backgroundColor: Swift::String
+    public let cornerRadius: CoreFoundation::CGFloat
+    public init(backgroundColor: Swift::String, cornerRadius: CoreFoundation::CGFloat)
+    public static func == (a: MadSDK::InAppAdContentNative.MadSDK::DisplayOptions, b: MadSDK::InAppAdContentNative.MadSDK::DisplayOptions) -> Swift::Bool
   }
-  public static func == (lhs: MadSDK.InAppAdContentNative, rhs: MadSDK.InAppAdContentNative) -> Swift.Bool
+  public static func == (lhs: MadSDK::InAppAdContentNative, rhs: MadSDK::InAppAdContentNative) -> Swift::Bool
 }
-public enum InAppAdLoadError : Swift.Error, Foundation.LocalizedError {
+public enum InAppAdLoadError : Swift::Error, Foundation::LocalizedError {
   case network
   case sdkNotInitialized
   case adLoad
   case requestTimeout
   case cancelled
-  #if compiler(>=5.3) && $NonescapableTypes
-  public var errorDescription: Swift.String? {
+  public var errorDescription: Swift::String? {
     get
   }
-  #endif
-  public static func == (a: MadSDK.InAppAdLoadError, b: MadSDK.InAppAdLoadError) -> Swift.Bool
-  public func hash(into hasher: inout Swift.Hasher)
-  public var hashValue: Swift.Int {
+  public static func == (a: MadSDK::InAppAdLoadError, b: MadSDK::InAppAdLoadError) -> Swift::Bool
+  public func hash(into hasher: inout Swift::Hasher)
+  public var hashValue: Swift::Int {
     get
   }
 }
 public protocol InAppAdLoaderDelegate : AnyObject {
-  func inAppAdLoader(_ loader: any MadSDK.InAppAdLoaderProtocol, didReceive response: MadSDK.InAppAdLoader.Response)
+  func inAppAdLoader(_ loader: any MadSDK::InAppAdLoaderProtocol, didReceive response: MadSDK::InAppAdLoader.MadSDK::Response)
 }
-final public class InAppAdLoader : MadSDK.InAppAdLoaderProtocol {
+final public class InAppAdLoader : MadSDK::InAppAdLoaderProtocol {
   public enum Response {
-    case success(MadSDK.InAppAdContent, MadSDK.AdSlot)
-    case failure(MadSDK.InAppAdLoadError, MadSDK.AdSlot)
-    case noContent(MadSDK.AdSlot)
+    case success(MadSDK::InAppAdContent, MadSDK::AdSlot)
+    case failure(MadSDK::InAppAdLoadError, MadSDK::AdSlot)
+    case noContent(MadSDK::AdSlot)
   }
-  weak final public var delegate: (any MadSDK.InAppAdLoaderDelegate)?
+  weak final public var delegate: (any MadSDK::InAppAdLoaderDelegate)?
   public init()
   @discardableResult
-  final public func load(_ request: MadSDK.InAppAdRequest) -> any MadSDK.Cancellable
+  final public func load(_ request: MadSDK::InAppAdRequest) -> any MadSDK::Cancellable
   @objc deinit
 }
 public protocol InAppAdLoaderProtocol : AnyObject {
-  #if compiler(>=5.3) && $NonescapableTypes
-  var delegate: (any MadSDK.InAppAdLoaderDelegate)? { get set }
-  #endif
+  var delegate: (any MadSDK::InAppAdLoaderDelegate)? { get set }
   @discardableResult
-  func load(_ request: MadSDK.InAppAdRequest) -> any MadSDK.Cancellable
+  func load(_ request: MadSDK::InAppAdRequest) -> any MadSDK::Cancellable
 }
-public struct InAppAdRequest : Swift.Equatable {
-  public let padId: Swift.String
-  public let targetings: [Swift.String : Swift.String]
-  public let isDebugCreativeEnabled: Swift.Bool
-  public init(padId: Swift.String, targetings: [Swift.String : Swift.String] = [:], isDebugCreativeEnabled: Swift.Bool = false)
-  public static func == (a: MadSDK.InAppAdRequest, b: MadSDK.InAppAdRequest) -> Swift.Bool
+public struct InAppAdRequest : Swift::Equatable {
+  public let padId: Swift::String
+  public let targetings: [Swift::String : Swift::String]
+  public let isDebugCreativeEnabled: Swift::Bool
+  public init(padId: Swift::String, targetings: [Swift::String : Swift::String] = [:], isDebugCreativeEnabled: Swift::Bool = false)
+  public static func == (a: MadSDK::InAppAdRequest, b: MadSDK::InAppAdRequest) -> Swift::Bool
 }
 public struct InAppNamespace {
   public init()
-  public func load(_ request: MadSDK.InAppAdRequest) async -> MadSDK.InAppAdLoader.Response
+  public func load(_ request: MadSDK::InAppAdRequest) async -> MadSDK::InAppAdLoader.MadSDK::Response
 }
-extension MadSDK.InlineAd {
+extension MadSDK::InlineAd {
   public enum Action {
-    case onUrlClicked(info: MadSDK.InlineAdInfo, type: Swift.String, url: Swift.String)
-    case onPromocodeCopy(info: MadSDK.InlineAdInfo, promocode: Swift.String)
-    case onCustomAction(info: MadSDK.InlineAdInfo, action: Swift.String, data: [Swift.String : Swift.String])
+    case onUrlClicked(info: MadSDK::InlineAdInfo, type: Swift::String, url: Swift::String)
+    case onPromocodeCopy(info: MadSDK::InlineAdInfo, promocode: Swift::String)
+    case onCustomAction(info: MadSDK::InlineAdInfo, action: Swift::String, data: [Swift::String : Swift::String])
   }
 }
-extension MadSDK.InlineAd.Event {
+extension MadSDK::InlineAd.MadSDK::Event {
   public enum Banner {
-    case onBlockView(MadSDK.MultiformatInfo)
-    case onCreativeView(MadSDK.MultiformatInfo)
+    case onBlockView(MadSDK::MultiformatInfo)
+    case onCreativeView(MadSDK::MultiformatInfo)
   }
 }
-extension MadSDK.InlineAd.Event {
+extension MadSDK::InlineAd.MadSDK::Event {
   public enum Clickout {
-    case onBlockView(MadSDK.ClickoutInfo)
-    case onCoverView(MadSDK.ClickoutInfo)
-    case onSlideView(MadSDK.ClickoutInfo)
-    case onProductShelfEvent(MadSDK.ClickoutInfo, shelfId: Swift.String, event: MadSDK.InlineNativeContentEvent)
+    case onBlockView(MadSDK::ClickoutInfo)
+    case onCoverView(MadSDK::ClickoutInfo)
+    case onSlideView(MadSDK::ClickoutInfo)
+    case onProductShelfEvent(MadSDK::ClickoutInfo, shelfId: Swift::String, event: MadSDK::InlineNativeContentEvent)
   }
 }
-extension MadSDK.InlineAd.Event {
+extension MadSDK::InlineAd.MadSDK::Event {
   public enum Native {
-    case onBlockView(MadSDK.NativeInlineInfo)
+    case onBlockView(MadSDK::NativeInlineInfo)
   }
 }
-extension MadSDK.InlineAd.Event {
+extension MadSDK::InlineAd.MadSDK::Event {
   public enum Stories {
-    case onBlockView(MadSDK.StoryInfo)
-    case onCoverView(MadSDK.StoryInfo)
-    case onCreativeView(MadSDK.StoryInfo)
-    case onSlideView(MadSDK.StoryInfo)
-    case onSlideDismissed(MadSDK.StoryInfo)
+    case onBlockView(MadSDK::StoryInfo)
+    case onCoverView(MadSDK::StoryInfo)
+    case onCreativeView(MadSDK::StoryInfo)
+    case onSlideView(MadSDK::StoryInfo)
+    case onSlideDismissed(MadSDK::StoryInfo)
   }
 }
-extension MadSDK.InlineAd {
+extension MadSDK::InlineAd {
   public enum Event {
-    case stories(MadSDK.InlineAd.Event.Stories)
-    case banner(MadSDK.InlineAd.Event.Banner)
-    case clickout(MadSDK.InlineAd.Event.Clickout)
-    case native(MadSDK.InlineAd.Event.Native)
+    case stories(MadSDK::InlineAd.MadSDK::Event.MadSDK::Stories)
+    case banner(MadSDK::InlineAd.MadSDK::Event.MadSDK::Banner)
+    case clickout(MadSDK::InlineAd.MadSDK::Event.MadSDK::Clickout)
+    case native(MadSDK::InlineAd.MadSDK::Event.MadSDK::Native)
   }
 }
-extension MadSDK.InlineAd {
-  final public var events: _Concurrency.AsyncStream<MadSDK.InlineAd.Event> {
+extension MadSDK::InlineAd {
+  final public var events: _Concurrency::AsyncStream<MadSDK::InlineAd.MadSDK::Event> {
     get
   }
-  final public var actions: _Concurrency.AsyncStream<MadSDK.InlineAd.Action> {
+  final public var actions: _Concurrency::AsyncStream<MadSDK::InlineAd.MadSDK::Action> {
     get
   }
 }
 public protocol InlineAdDelegate : AnyObject {
-  func inlineAd(_ ad: MadSDK.InlineAd, didEmit event: MadSDK.InlineAd.Event)
-  func inlineAd(_ ad: MadSDK.InlineAd, didEmit action: MadSDK.InlineAd.Action)
+  func inlineAd(_ ad: MadSDK::InlineAd, didEmit event: MadSDK::InlineAd.MadSDK::Event)
+  func inlineAd(_ ad: MadSDK::InlineAd, didEmit action: MadSDK::InlineAd.MadSDK::Action)
 }
 @_hasMissingDesignatedInitializers final public class InlineAd {
-  weak final public var delegate: (any MadSDK.InlineAdDelegate)?
-  final public var format: MadSDK.InlineAdFormat {
+  weak final public var delegate: (any MadSDK::InlineAdDelegate)?
+  final public var format: MadSDK::InlineAdFormat {
     get
   }
   @objc deinit
 }
-extension MadSDK.MadsSDK {
-  #if compiler(>=5.3) && $NonescapableTypes
-  public static func render(_ ad: MadSDK.InlineAd, inVC viewController: UIKit.UIViewController? = nil, configuration: MadSDK.InlineAdConfiguration? = nil) -> UIKit.UIView
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
-  public static func render(_ ad: MadSDK.InlineAd, inVC viewController: UIKit.UIViewController? = nil, configuration: MadSDK.InlineAdConfiguration? = nil, content: (any MadSDK.NativeContentEventDelegate) -> UIKit.UIView) -> UIKit.UIView
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
-  @_disfavoredOverload public static func render(_ ad: MadSDK.InlineAd, inVC viewController: UIKit.UIViewController? = nil, configuration: MadSDK.InlineAdConfiguration? = nil, nativeContent: (MadSDK.InlineNativeContentContext) -> UIKit.UIView?) -> UIKit.UIView
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
-  public static func showFullscreen(_ ad: MadSDK.InlineAd, inVC viewController: UIKit.UIViewController? = nil)
-  #endif
+extension MadSDK::MadsSDK {
+  public static func render(_ ad: MadSDK::InlineAd, inVC viewController: UIKit::UIViewController? = nil, configuration: MadSDK::InlineAdConfiguration? = nil) -> UIKit::UIView
+  public static func render(_ ad: MadSDK::InlineAd, inVC viewController: UIKit::UIViewController? = nil, configuration: MadSDK::InlineAdConfiguration? = nil, content: (any MadSDK::NativeContentEventDelegate) -> UIKit::UIView) -> UIKit::UIView
+  @_disfavoredOverload public static func render(_ ad: MadSDK::InlineAd, inVC viewController: UIKit::UIViewController? = nil, configuration: MadSDK::InlineAdConfiguration? = nil, nativeContent: (MadSDK::InlineNativeContentContext) -> UIKit::UIView?) -> UIKit::UIView
+  public static func showFullscreen(_ ad: MadSDK::InlineAd, inVC viewController: UIKit::UIViewController? = nil)
 }
-public enum InlineAdInfo : Swift.Equatable {
-  case stories(MadSDK.StoryInfo)
-  case banner(MadSDK.MultiformatInfo)
-  case clickout(MadSDK.ClickoutInfo)
-  public static func == (a: MadSDK.InlineAdInfo, b: MadSDK.InlineAdInfo) -> Swift.Bool
+public enum InlineAdInfo : Swift::Equatable {
+  case stories(MadSDK::StoryInfo)
+  case banner(MadSDK::MultiformatInfo)
+  case clickout(MadSDK::ClickoutInfo)
+  public static func == (a: MadSDK::InlineAdInfo, b: MadSDK::InlineAdInfo) -> Swift::Bool
 }
-public enum InlineAdLoadError : Swift.Error, Foundation.LocalizedError {
+public enum InlineAdLoadError : Swift::Error, Foundation::LocalizedError {
   case network
   case sdkNotInitialized
   case adLoad
   case requestTimeout
   case cancelled
-  #if compiler(>=5.3) && $NonescapableTypes
-  public var errorDescription: Swift.String? {
+  public var errorDescription: Swift::String? {
     get
   }
-  #endif
-  public static func == (a: MadSDK.InlineAdLoadError, b: MadSDK.InlineAdLoadError) -> Swift.Bool
-  public func hash(into hasher: inout Swift.Hasher)
-  public var hashValue: Swift.Int {
+  public static func == (a: MadSDK::InlineAdLoadError, b: MadSDK::InlineAdLoadError) -> Swift::Bool
+  public func hash(into hasher: inout Swift::Hasher)
+  public var hashValue: Swift::Int {
     get
   }
 }
 public protocol InlineAdLoaderDelegate : AnyObject {
-  func inlineAdLoader(_ loader: any MadSDK.InlineAdLoaderProtocol, didReceive response: MadSDK.InlineAdLoader.Response)
+  func inlineAdLoader(_ loader: any MadSDK::InlineAdLoaderProtocol, didReceive response: MadSDK::InlineAdLoader.MadSDK::Response)
 }
-final public class InlineAdLoader : MadSDK.InlineAdLoaderProtocol {
+final public class InlineAdLoader : MadSDK::InlineAdLoaderProtocol {
   public enum Response {
-    case success(MadSDK.InlineAd, MadSDK.AdSlot)
-    case failure(MadSDK.InlineAdLoadError, MadSDK.AdSlot)
-    case noContent(MadSDK.AdSlot)
+    case success(MadSDK::InlineAd, MadSDK::AdSlot)
+    case failure(MadSDK::InlineAdLoadError, MadSDK::AdSlot)
+    case noContent(MadSDK::AdSlot)
   }
-  weak final public var delegate: (any MadSDK.InlineAdLoaderDelegate)?
+  weak final public var delegate: (any MadSDK::InlineAdLoaderDelegate)?
   public init()
   @discardableResult
-  final public func load(_ request: MadSDK.InlineAdRequest) -> any MadSDK.Cancellable
+  final public func load(_ request: MadSDK::InlineAdRequest) -> any MadSDK::Cancellable
   @objc deinit
 }
 public protocol InlineAdLoaderProtocol : AnyObject {
-  #if compiler(>=5.3) && $NonescapableTypes
-  var delegate: (any MadSDK.InlineAdLoaderDelegate)? { get set }
-  #endif
+  var delegate: (any MadSDK::InlineAdLoaderDelegate)? { get set }
   @discardableResult
-  func load(_ request: MadSDK.InlineAdRequest) -> any MadSDK.Cancellable
+  func load(_ request: MadSDK::InlineAdRequest) -> any MadSDK::Cancellable
 }
-public struct InlineAdRequest : Swift.Equatable {
-  public let slot: MadSDK.AdSlot
-  public let targetings: [Swift.String : Swift.String]
-  public let isDebugCreativeEnabled: Swift.Bool
-  public init(slot: MadSDK.AdSlot, targetings: [Swift.String : Swift.String] = [:], isDebugCreativeEnabled: Swift.Bool = false)
-  public static func == (a: MadSDK.InlineAdRequest, b: MadSDK.InlineAdRequest) -> Swift.Bool
+public struct InlineAdRequest : Swift::Equatable {
+  public let slot: MadSDK::AdSlot
+  public let targetings: [Swift::String : Swift::String]
+  public let isDebugCreativeEnabled: Swift::Bool
+  public init(slot: MadSDK::AdSlot, targetings: [Swift::String : Swift::String] = [:], isDebugCreativeEnabled: Swift::Bool = false)
+  public static func == (a: MadSDK::InlineAdRequest, b: MadSDK::InlineAdRequest) -> Swift::Bool
 }
 public struct InlineNamespace {
   public init()
-  public func load(_ request: MadSDK.InlineAdRequest) async -> MadSDK.InlineAdLoader.Response
+  public func load(_ request: MadSDK::InlineAdRequest) async -> MadSDK::InlineAdLoader.MadSDK::Response
 }
 @_hasMissingDesignatedInitializers final public class InlineAdProvider {
   public enum Response {
-    case success(MadSDK.AdSlot)
-    case failure(MadSDK.InlineAdLoadError, MadSDK.AdSlot)
-    case noContent(MadSDK.AdSlot)
+    case success(MadSDK::AdSlot)
+    case failure(MadSDK::InlineAdLoadError, MadSDK::AdSlot)
+    case noContent(MadSDK::AdSlot)
   }
-  weak final public var loadingDelegate: (any MadSDK.InlineAdProviderLoadingDelegate)?
-  weak final public var delegate: (any MadSDK.InlineAdProviderDelegate)?
+  weak final public var loadingDelegate: (any MadSDK::InlineAdProviderLoadingDelegate)?
+  weak final public var delegate: (any MadSDK::InlineAdProviderDelegate)?
   public init()
   @objc deinit
-  final public func load(_ request: MadSDK.InlineAdRequest)
-  final public func load(_ requests: [MadSDK.InlineAdRequest])
-  #if compiler(>=5.3) && $NonescapableTypes
-  final public func reload(_ request: MadSDK.InlineAdRequest? = nil)
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
-  final public func format(for slot: MadSDK.AdSlot) -> MadSDK.InlineAdFormat?
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
-  final public func view(for slot: MadSDK.AdSlot, in viewController: UIKit.UIViewController? = nil, configuration: MadSDK.InlineAdConfiguration? = nil) -> UIKit.UIView?
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
-  final public func view(for slot: MadSDK.AdSlot, in viewController: UIKit.UIViewController? = nil, configuration: MadSDK.InlineAdConfiguration? = nil, content: (any MadSDK.NativeContentEventDelegate) -> UIKit.UIView) -> UIKit.UIView?
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
-  @_disfavoredOverload final public func view(for slot: MadSDK.AdSlot, in viewController: UIKit.UIViewController? = nil, configuration: MadSDK.InlineAdConfiguration? = nil, nativeContent: (MadSDK.InlineNativeContentContext) -> UIKit.UIView?) -> UIKit.UIView?
-  #endif
-  final public func cancel(slot: MadSDK.AdSlot)
+  final public func load(_ request: MadSDK::InlineAdRequest)
+  final public func load(_ requests: [MadSDK::InlineAdRequest])
+  final public func reload(_ request: MadSDK::InlineAdRequest? = nil)
+  final public func format(for slot: MadSDK::AdSlot) -> MadSDK::InlineAdFormat?
+  final public func view(for slot: MadSDK::AdSlot, in viewController: UIKit::UIViewController? = nil, configuration: MadSDK::InlineAdConfiguration? = nil) -> UIKit::UIView?
+  final public func view(for slot: MadSDK::AdSlot, in viewController: UIKit::UIViewController? = nil, configuration: MadSDK::InlineAdConfiguration? = nil, content: (any MadSDK::NativeContentEventDelegate) -> UIKit::UIView) -> UIKit::UIView?
+  @_disfavoredOverload final public func view(for slot: MadSDK::AdSlot, in viewController: UIKit::UIViewController? = nil, configuration: MadSDK::InlineAdConfiguration? = nil, nativeContent: (MadSDK::InlineNativeContentContext) -> UIKit::UIView?) -> UIKit::UIView?
+  final public func cancel(slot: MadSDK::AdSlot)
   final public func cancelAll()
 }
-extension MadSDK.InlineAdProvider : MadSDK.InlineAdLoaderDelegate {
-  final public func inlineAdLoader(_ loader: any MadSDK.InlineAdLoaderProtocol, didReceive response: MadSDK.InlineAdLoader.Response)
+extension MadSDK::InlineAdProvider : MadSDK::InlineAdLoaderDelegate {
+  final public func inlineAdLoader(_ loader: any MadSDK::InlineAdLoaderProtocol, didReceive response: MadSDK::InlineAdLoader.MadSDK::Response)
 }
-extension MadSDK.InlineAdProvider : MadSDK.InlineAdDelegate {
-  final public func inlineAd(_ ad: MadSDK.InlineAd, didEmit event: MadSDK.InlineAd.Event)
-  final public func inlineAd(_ ad: MadSDK.InlineAd, didEmit action: MadSDK.InlineAd.Action)
+extension MadSDK::InlineAdProvider : MadSDK::InlineAdDelegate {
+  final public func inlineAd(_ ad: MadSDK::InlineAd, didEmit event: MadSDK::InlineAd.MadSDK::Event)
+  final public func inlineAd(_ ad: MadSDK::InlineAd, didEmit action: MadSDK::InlineAd.MadSDK::Action)
 }
 public protocol InlineAdProviderDelegate : AnyObject {
-  func inlineAdProvider(_ provider: MadSDK.InlineAdProvider, didEmit event: MadSDK.InlineAd.Event, for slot: MadSDK.AdSlot)
-  func inlineAdProvider(_ provider: MadSDK.InlineAdProvider, didEmit action: MadSDK.InlineAd.Action, for slot: MadSDK.AdSlot)
+  func inlineAdProvider(_ provider: MadSDK::InlineAdProvider, didEmit event: MadSDK::InlineAd.MadSDK::Event, for slot: MadSDK::AdSlot)
+  func inlineAdProvider(_ provider: MadSDK::InlineAdProvider, didEmit action: MadSDK::InlineAd.MadSDK::Action, for slot: MadSDK::AdSlot)
 }
 public protocol InlineAdProviderLoadingDelegate : AnyObject {
-  func inlineAdProvider(_ provider: MadSDK.InlineAdProvider, didReceive response: MadSDK.InlineAdProvider.Response, for slot: MadSDK.AdSlot)
+  func inlineAdProvider(_ provider: MadSDK::InlineAdProvider, didReceive response: MadSDK::InlineAdProvider.MadSDK::Response, for slot: MadSDK::AdSlot)
 }
-public struct Configuration : Swift.Equatable {
-  public let isDebugLogsEnabled: Swift.Bool
-  public let isDebugCreativeEnabled: Swift.Bool
-  public init(isDebugLogsEnabled: Swift.Bool = false, isDebugCreativeEnabled: Swift.Bool = false)
-  public static func == (a: MadSDK.Configuration, b: MadSDK.Configuration) -> Swift.Bool
+public struct Configuration : Swift::Equatable {
+  public let isDebugLogsEnabled: Swift::Bool
+  public let isDebugCreativeEnabled: Swift::Bool
+  public init(isDebugLogsEnabled: Swift::Bool = false, isDebugCreativeEnabled: Swift::Bool = false)
+  public static func == (a: MadSDK::Configuration, b: MadSDK::Configuration) -> Swift::Bool
 }
 public enum MadsSDK {
-  public static let version: Swift.String
-  public static var isDebugLogsEnabled: Swift.Bool
-  public static var isDebugCreativeEnabled: Swift.Bool
-  public static var userId: Swift.String?
-  public static var gatewayBaseUrl: Swift.String
-  public static let inApp: MadSDK.InAppNamespace
-  public static let inLine: MadSDK.InlineNamespace
-  #if compiler(>=5.3) && $NonescapableTypes
-  public static func initialize(adRequestTimeoutMillis: Swift.Int64 = 10_000, sentry: (any MadSDK.MadsSentryFactory)? = nil, imageLoader: some MadsImageLoader)
-  #endif
+  public static let version: Swift::String
+  public static var isDebugLogsEnabled: Swift::Bool
+  public static var isDebugCreativeEnabled: Swift::Bool
+  public static var userId: Swift::String?
+  public static var gatewayBaseUrl: Swift::String
+  public static let inApp: MadSDK::InAppNamespace
+  public static let inLine: MadSDK::InlineNamespace
+  public static func initialize(adRequestTimeoutMillis: Swift::Int64 = 10_000, sentry: (any MadSDK::MadsSentryFactory)? = nil, imageLoader: some MadsImageLoader)
 }
-public struct AdSlot : Swift.Hashable {
-  public let padId: Swift.String
-  public let position: Swift.Int
-  public init(padId: Swift.String, position: Swift.Int = 0)
-  public func with(position: Swift.Int) -> MadSDK.AdSlot
-  public static func == (a: MadSDK.AdSlot, b: MadSDK.AdSlot) -> Swift.Bool
-  public func hash(into hasher: inout Swift.Hasher)
-  public var hashValue: Swift.Int {
+public struct AdSlot : Swift::Hashable {
+  public let padId: Swift::String
+  public let position: Swift::Int
+  public init(padId: Swift::String, position: Swift::Int = 0)
+  public func with(position: Swift::Int) -> MadSDK::AdSlot
+  public static func == (a: MadSDK::AdSlot, b: MadSDK::AdSlot) -> Swift::Bool
+  public func hash(into hasher: inout Swift::Hasher)
+  public var hashValue: Swift::Int {
     get
   }
 }
-public struct ClickoutInfo : Swift.Equatable {
-  public let slot: MadSDK.AdSlot
-  public let itemId: Swift.String?
-  public let slideId: Swift.String?
-  public let format: MadSDK.InlineAdFormat
-  public static func == (a: MadSDK.ClickoutInfo, b: MadSDK.ClickoutInfo) -> Swift.Bool
+public struct ClickoutInfo : Swift::Equatable {
+  public let slot: MadSDK::AdSlot
+  public let itemId: Swift::String?
+  public let slideId: Swift::String?
+  public let format: MadSDK::InlineAdFormat
+  public static func == (a: MadSDK::ClickoutInfo, b: MadSDK::ClickoutInfo) -> Swift::Bool
 }
-public struct InAppInfo : Swift.Equatable {
-  public let slot: MadSDK.AdSlot
-  public let creativeId: Swift.String?
-  public let format: Swift.String
-  #if compiler(>=5.3) && $NonescapableTypes
-  public init(slot: MadSDK.AdSlot, creativeId: Swift.String?, format: Swift.String)
-  #endif
-  public static func == (a: MadSDK.InAppInfo, b: MadSDK.InAppInfo) -> Swift.Bool
+public struct InAppInfo : Swift::Equatable {
+  public let slot: MadSDK::AdSlot
+  public let creativeId: Swift::String?
+  public let format: Swift::String
+  public init(slot: MadSDK::AdSlot, creativeId: Swift::String?, format: Swift::String)
+  public static func == (a: MadSDK::InAppInfo, b: MadSDK::InAppInfo) -> Swift::Bool
 }
-public struct InlineAdConfiguration : Swift.Equatable {
-  public var stories: MadSDK.InlineStoriesConfiguration?
-  #if compiler(>=5.3) && $NonescapableTypes
-  public init(stories: MadSDK.InlineStoriesConfiguration? = nil)
-  #endif
-  public static func == (a: MadSDK.InlineAdConfiguration, b: MadSDK.InlineAdConfiguration) -> Swift.Bool
+public struct InlineAdConfiguration : Swift::Equatable {
+  public var stories: MadSDK::InlineStoriesConfiguration?
+  public init(stories: MadSDK::InlineStoriesConfiguration? = nil)
+  public static func == (a: MadSDK::InlineAdConfiguration, b: MadSDK::InlineAdConfiguration) -> Swift::Bool
 }
-public struct InlineStoriesConfiguration : Swift.Equatable {
-  public var contentInsets: UIKit.NSDirectionalEdgeInsets
-  public init(contentInsets: UIKit.NSDirectionalEdgeInsets)
-  public static func == (a: MadSDK.InlineStoriesConfiguration, b: MadSDK.InlineStoriesConfiguration) -> Swift.Bool
+public struct InlineStoriesConfiguration : Swift::Equatable {
+  public var contentInsets: UIKit::NSDirectionalEdgeInsets
+  public init(contentInsets: UIKit::NSDirectionalEdgeInsets)
+  public static func == (a: MadSDK::InlineStoriesConfiguration, b: MadSDK::InlineStoriesConfiguration) -> Swift::Bool
 }
-public struct InlineAdFormat : Swift.Equatable {
-  public let type: MadSDK.InlineAdFormatType
-  public init(type: MadSDK.InlineAdFormatType)
-  public static func == (a: MadSDK.InlineAdFormat, b: MadSDK.InlineAdFormat) -> Swift.Bool
+public struct InlineAdFormat : Swift::Equatable {
+  public let type: MadSDK::InlineAdFormatType
+  public init(type: MadSDK::InlineAdFormatType)
+  public static func == (a: MadSDK::InlineAdFormat, b: MadSDK::InlineAdFormat) -> Swift::Bool
 }
-public enum InlineAdFormatType : Swift.Equatable {
-  case banner(MadSDK.InlineAdFormatType.Banner)
+public enum InlineAdFormatType : Swift::Equatable {
+  case banner(MadSDK::InlineAdFormatType.MadSDK::Banner)
   case clickout
   case stories
-  case native(widgetId: Swift.String)
+  case native(widgetId: Swift::String)
   case unknown
-  public enum Banner : Swift.String, Swift.Equatable {
+  public enum Banner : Swift::String, Swift::Equatable {
     case single
     case carousel
-    #if compiler(>=5.3) && $NonescapableTypes
-    public init?(rawValue: Swift.String)
-    #endif
-    public typealias RawValue = Swift.String
-    public var rawValue: Swift.String {
+    public init?(rawValue: Swift::String)
+    public typealias RawValue = Swift::String
+    public var rawValue: Swift::String {
       get
     }
   }
-  public static func == (a: MadSDK.InlineAdFormatType, b: MadSDK.InlineAdFormatType) -> Swift.Bool
+  public static func == (a: MadSDK::InlineAdFormatType, b: MadSDK::InlineAdFormatType) -> Swift::Bool
 }
-public struct MultiformatInfo : Swift.Equatable {
-  public let slot: MadSDK.AdSlot
-  public let creativeId: Swift.String?
-  public let format: MadSDK.InlineAdFormat
-  public static func == (a: MadSDK.MultiformatInfo, b: MadSDK.MultiformatInfo) -> Swift.Bool
+public struct MultiformatInfo : Swift::Equatable {
+  public let slot: MadSDK::AdSlot
+  public let creativeId: Swift::String?
+  public let format: MadSDK::InlineAdFormat
+  public static func == (a: MadSDK::MultiformatInfo, b: MadSDK::MultiformatInfo) -> Swift::Bool
 }
-public struct NativeInlineInfo : Swift.Equatable {
-  public let slot: MadSDK.AdSlot
-  public let widgetId: Swift.String
-  public let format: MadSDK.InlineAdFormat
-  public static func == (a: MadSDK.NativeInlineInfo, b: MadSDK.NativeInlineInfo) -> Swift.Bool
+public struct NativeInlineInfo : Swift::Equatable {
+  public let slot: MadSDK::AdSlot
+  public let widgetId: Swift::String
+  public let format: MadSDK::InlineAdFormat
+  public static func == (a: MadSDK::NativeInlineInfo, b: MadSDK::NativeInlineInfo) -> Swift::Bool
 }
-public struct StoryInfo : Swift.Equatable {
-  public let slot: MadSDK.AdSlot
-  public let creativeId: Swift.String?
-  public let slideId: Swift.String?
-  public let format: MadSDK.InlineAdFormat
-  public static func == (a: MadSDK.StoryInfo, b: MadSDK.StoryInfo) -> Swift.Bool
+public struct StoryInfo : Swift::Equatable {
+  public let slot: MadSDK::AdSlot
+  public let creativeId: Swift::String?
+  public let slideId: Swift::String?
+  public let format: MadSDK::InlineAdFormat
+  public static func == (a: MadSDK::StoryInfo, b: MadSDK::StoryInfo) -> Swift::Bool
 }
-extension MadSDK.MadsSDK {
-  #if compiler(>=5.3) && $NonescapableTypes
+extension MadSDK::MadsSDK {
   @discardableResult
-  public static func presentNativeModal(ad: MadSDK.InAppAdContentNative, configuration: MadSDK.NativeModalConfiguration = .init(), delegate: (any MadSDK.NativeModalDelegate)? = nil, from presenter: UIKit.UIViewController? = nil, content: (MadSDK.NativeModalHandle) -> UIKit.UIViewController) -> MadSDK.NativeModalHandle
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
+  public static func presentNativeModal(ad: MadSDK::InAppAdContentNative, configuration: MadSDK::NativeModalConfiguration = .init(), delegate: (any MadSDK::NativeModalDelegate)? = nil, from presenter: UIKit::UIViewController? = nil, content: (MadSDK::NativeModalHandle) -> UIKit::UIViewController) -> MadSDK::NativeModalHandle
   @discardableResult
-  public static func presentNativeModal(ad: MadSDK.InAppAdContentNative, configuration: MadSDK.NativeModalConfiguration = .init(), delegate: (any MadSDK.NativeModalDelegate)? = nil, from presenter: UIKit.UIViewController? = nil, content: (MadSDK.NativeModalHandle) -> UIKit.UIView) -> MadSDK.NativeModalHandle
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
+  public static func presentNativeModal(ad: MadSDK::InAppAdContentNative, configuration: MadSDK::NativeModalConfiguration = .init(), delegate: (any MadSDK::NativeModalDelegate)? = nil, from presenter: UIKit::UIViewController? = nil, content: (MadSDK::NativeModalHandle) -> UIKit::UIView) -> MadSDK::NativeModalHandle
   @discardableResult
-  public static func presentNativeModal(ad advertisement: MadSDK.InAppAdContentNative, configuration: MadSDK.NativeModalConfiguration = .init(), delegate: (any MadSDK.NativeModalDelegate)? = nil, embeddedIn host: UIKit.UIViewController, bottomAnchor: UIKit.NSLayoutYAxisAnchor? = nil, content: (MadSDK.NativeModalHandle) -> UIKit.UIViewController) -> MadSDK.NativeModalHandle
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
+  public static func presentNativeModal(ad advertisement: MadSDK::InAppAdContentNative, configuration: MadSDK::NativeModalConfiguration = .init(), delegate: (any MadSDK::NativeModalDelegate)? = nil, embeddedIn host: UIKit::UIViewController, bottomAnchor: UIKit::NSLayoutYAxisAnchor? = nil, content: (MadSDK::NativeModalHandle) -> UIKit::UIViewController) -> MadSDK::NativeModalHandle
   @discardableResult
-  public static func presentNativeModal(ad advertisement: MadSDK.InAppAdContentNative, configuration: MadSDK.NativeModalConfiguration = .init(), delegate: (any MadSDK.NativeModalDelegate)? = nil, embeddedIn host: UIKit.UIViewController, bottomAnchor: UIKit.NSLayoutYAxisAnchor? = nil, content: (MadSDK.NativeModalHandle) -> UIKit.UIView) -> MadSDK.NativeModalHandle
-  #endif
+  public static func presentNativeModal(ad advertisement: MadSDK::InAppAdContentNative, configuration: MadSDK::NativeModalConfiguration = .init(), delegate: (any MadSDK::NativeModalDelegate)? = nil, embeddedIn host: UIKit::UIViewController, bottomAnchor: UIKit::NSLayoutYAxisAnchor? = nil, content: (MadSDK::NativeModalHandle) -> UIKit::UIView) -> MadSDK::NativeModalHandle
 }
 public struct NativeModalConfiguration {
-  public var title: Swift.String?
-  public var showsCloseButton: Swift.Bool
-  public var grabberStyle: MadSDK.NativeModalGrabberStyle
-  public var initialDetent: MadSDK.NativeModalDetent
-  public var tapOutsideToDismiss: Swift.Bool
-  public var allowsPanToDismiss: Swift.Bool
-  public var dimmingAlpha: CoreFoundation.CGFloat
-  public var reservesBottomSafeArea: Swift.Bool
-  public var adjustsForKeyboard: Swift.Bool
-  public var cornerRadius: CoreFoundation.CGFloat?
-  public var backgroundColor: UIKit.UIColor?
-  #if compiler(>=5.3) && $NonescapableTypes
-  public init(title: Swift.String? = nil, showsCloseButton: Swift.Bool = true, grabberStyle: MadSDK.NativeModalGrabberStyle = .outside, initialDetent: MadSDK.NativeModalDetent = .intrinsic, tapOutsideToDismiss: Swift.Bool = true, allowsPanToDismiss: Swift.Bool = true, dimmingAlpha: CoreFoundation.CGFloat = 0.55, reservesBottomSafeArea: Swift.Bool = false, adjustsForKeyboard: Swift.Bool = false, cornerRadius: CoreFoundation.CGFloat? = nil, backgroundColor: UIKit.UIColor? = nil)
-  #endif
+  public var title: Swift::String?
+  public var showsCloseButton: Swift::Bool
+  public var grabberStyle: MadSDK::NativeModalGrabberStyle
+  public var initialDetent: MadSDK::NativeModalDetent
+  public var tapOutsideToDismiss: Swift::Bool
+  public var allowsPanToDismiss: Swift::Bool
+  public var dimmingAlpha: CoreFoundation::CGFloat
+  public var reservesBottomSafeArea: Swift::Bool
+  public var adjustsForKeyboard: Swift::Bool
+  public var cornerRadius: CoreFoundation::CGFloat?
+  public var backgroundColor: UIKit::UIColor?
+  public init(title: Swift::String? = nil, showsCloseButton: Swift::Bool = true, grabberStyle: MadSDK::NativeModalGrabberStyle = .outside, initialDetent: MadSDK::NativeModalDetent = .intrinsic, tapOutsideToDismiss: Swift::Bool = true, allowsPanToDismiss: Swift::Bool = true, dimmingAlpha: CoreFoundation::CGFloat = 0.55, reservesBottomSafeArea: Swift::Bool = false, adjustsForKeyboard: Swift::Bool = false, cornerRadius: CoreFoundation::CGFloat? = nil, backgroundColor: UIKit::UIColor? = nil)
 }
 public enum NativeModalDetent {
   case intrinsic
-  case fraction(CoreFoundation.CGFloat)
-  case fixed(CoreFoundation.CGFloat)
+  case fraction(CoreFoundation::CGFloat)
+  case fixed(CoreFoundation::CGFloat)
 }
 public enum NativeModalGrabberStyle {
   case inside
   case outside
   case hidden
-  public static func == (a: MadSDK.NativeModalGrabberStyle, b: MadSDK.NativeModalGrabberStyle) -> Swift.Bool
-  public func hash(into hasher: inout Swift.Hasher)
-  public var hashValue: Swift.Int {
+  public static func == (a: MadSDK::NativeModalGrabberStyle, b: MadSDK::NativeModalGrabberStyle) -> Swift::Bool
+  public func hash(into hasher: inout Swift::Hasher)
+  public var hashValue: Swift::Int {
     get
   }
 }
@@ -685,93 +629,85 @@ public enum NativeModalDismissReason {
   case tapOutside
   case closeButton
   case programmatic
-  public static func == (a: MadSDK.NativeModalDismissReason, b: MadSDK.NativeModalDismissReason) -> Swift.Bool
-  public func hash(into hasher: inout Swift.Hasher)
-  public var hashValue: Swift.Int {
+  public static func == (a: MadSDK::NativeModalDismissReason, b: MadSDK::NativeModalDismissReason) -> Swift::Bool
+  public func hash(into hasher: inout Swift::Hasher)
+  public var hashValue: Swift::Int {
     get
   }
 }
 public protocol NativeModalDelegate : AnyObject {
-  func nativeModalWillPresent(_ handle: MadSDK.NativeModalHandle)
-  func nativeModalDidPresent(_ handle: MadSDK.NativeModalHandle)
-  func nativeModalShouldDismiss(_ handle: MadSDK.NativeModalHandle, reason: MadSDK.NativeModalDismissReason) -> Swift.Bool
-  func nativeModalWillDismiss(_ handle: MadSDK.NativeModalHandle, reason: MadSDK.NativeModalDismissReason)
-  func nativeModalDidDismiss(_ handle: MadSDK.NativeModalHandle, reason: MadSDK.NativeModalDismissReason)
+  func nativeModalWillPresent(_ handle: MadSDK::NativeModalHandle)
+  func nativeModalDidPresent(_ handle: MadSDK::NativeModalHandle)
+  func nativeModalShouldDismiss(_ handle: MadSDK::NativeModalHandle, reason: MadSDK::NativeModalDismissReason) -> Swift::Bool
+  func nativeModalWillDismiss(_ handle: MadSDK::NativeModalHandle, reason: MadSDK::NativeModalDismissReason)
+  func nativeModalDidDismiss(_ handle: MadSDK::NativeModalHandle, reason: MadSDK::NativeModalDismissReason)
 }
-extension MadSDK.NativeModalDelegate {
-  public func nativeModalWillPresent(_ handle: MadSDK.NativeModalHandle)
-  public func nativeModalDidPresent(_ handle: MadSDK.NativeModalHandle)
-  public func nativeModalShouldDismiss(_ handle: MadSDK.NativeModalHandle, reason: MadSDK.NativeModalDismissReason) -> Swift.Bool
-  public func nativeModalWillDismiss(_ handle: MadSDK.NativeModalHandle, reason: MadSDK.NativeModalDismissReason)
-  public func nativeModalDidDismiss(_ handle: MadSDK.NativeModalHandle, reason: MadSDK.NativeModalDismissReason)
+extension MadSDK::NativeModalDelegate {
+  public func nativeModalWillPresent(_ handle: MadSDK::NativeModalHandle)
+  public func nativeModalDidPresent(_ handle: MadSDK::NativeModalHandle)
+  public func nativeModalShouldDismiss(_ handle: MadSDK::NativeModalHandle, reason: MadSDK::NativeModalDismissReason) -> Swift::Bool
+  public func nativeModalWillDismiss(_ handle: MadSDK::NativeModalHandle, reason: MadSDK::NativeModalDismissReason)
+  public func nativeModalDidDismiss(_ handle: MadSDK::NativeModalHandle, reason: MadSDK::NativeModalDismissReason)
 }
 @_hasMissingDesignatedInitializers final public class NativeModalHandle {
-  final public func itemClick(index: Swift.Int)
-  #if compiler(>=5.3) && $NonescapableTypes
-  final public func dismiss(completion: (() -> Swift.Void)? = nil)
-  #endif
-  final public func invalidateSize(animated: Swift.Bool = true)
-  #if compiler(>=5.3) && $NonescapableTypes
+  final public func itemClick(index: Swift::Int)
+  final public func dismiss(completion: (() -> Swift::Void)? = nil)
+  final public func invalidateSize(animated: Swift::Bool = true)
   @discardableResult
-  final public func presentChild(configuration: MadSDK.NativeModalConfiguration = .init(), delegate: (any MadSDK.NativeModalDelegate)? = nil, content: (MadSDK.NativeModalHandle) -> UIKit.UIViewController) -> MadSDK.NativeModalHandle
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
+  final public func presentChild(configuration: MadSDK::NativeModalConfiguration = .init(), delegate: (any MadSDK::NativeModalDelegate)? = nil, content: (MadSDK::NativeModalHandle) -> UIKit::UIViewController) -> MadSDK::NativeModalHandle
   @discardableResult
-  final public func presentChild(configuration: MadSDK.NativeModalConfiguration = .init(), delegate: (any MadSDK.NativeModalDelegate)? = nil, content: (MadSDK.NativeModalHandle) -> UIKit.UIView) -> MadSDK.NativeModalHandle
-  #endif
+  final public func presentChild(configuration: MadSDK::NativeModalConfiguration = .init(), delegate: (any MadSDK::NativeModalDelegate)? = nil, content: (MadSDK::NativeModalHandle) -> UIKit::UIView) -> MadSDK::NativeModalHandle
   @objc deinit
 }
 public protocol MadsSentryFactory {
-  #if compiler(>=5.3) && $NonescapableTypes
-  func makeSentryClient(configuration: MadSDK.MadsSentryConfiguration) -> (any MadSDK.MadsSentryClient)?
-  #endif
+  func makeSentryClient(configuration: MadSDK::MadsSentryConfiguration) -> (any MadSDK::MadsSentryClient)?
 }
 public protocol MadsSentryClient : AnyObject {
-  func capture(event: MadSDK.MadsSentryEvent)
+  func capture(event: MadSDK::MadsSentryEvent)
 }
-public struct MadsSentryConfiguration : Swift.Equatable {
-  public let dsn: Swift.String
-  public let trustedCertificates: [Foundation.Data]
-  public let release: Swift.String
-  public init(dsn: Swift.String, trustedCertificates: [Foundation.Data], release: Swift.String)
-  public static func == (a: MadSDK.MadsSentryConfiguration, b: MadSDK.MadsSentryConfiguration) -> Swift.Bool
+public struct MadsSentryConfiguration : Swift::Equatable {
+  public let dsn: Swift::String
+  public let trustedCertificates: [Foundation::Data]
+  public let release: Swift::String
+  public init(dsn: Swift::String, trustedCertificates: [Foundation::Data], release: Swift::String)
+  public static func == (a: MadSDK::MadsSentryConfiguration, b: MadSDK::MadsSentryConfiguration) -> Swift::Bool
 }
-public struct MadsSentryEvent : Swift.Equatable {
-  public enum Level : Swift.Equatable {
+public struct MadsSentryEvent : Swift::Equatable {
+  public enum Level : Swift::Equatable {
     case error
     case info
-    public static func == (a: MadSDK.MadsSentryEvent.Level, b: MadSDK.MadsSentryEvent.Level) -> Swift.Bool
-    public func hash(into hasher: inout Swift.Hasher)
-    public var hashValue: Swift.Int {
+    public static func == (a: MadSDK::MadsSentryEvent.MadSDK::Level, b: MadSDK::MadsSentryEvent.MadSDK::Level) -> Swift::Bool
+    public func hash(into hasher: inout Swift::Hasher)
+    public var hashValue: Swift::Int {
       get
     }
   }
-  public let level: MadSDK.MadsSentryEvent.Level
-  public let message: Swift.String
-  public let exceptions: [MadSDK.MadsSentryException]
-  public let tags: [Swift.String : Swift.String]
-  public let extras: [Swift.String : Swift.String]
-  public let timestamp: Foundation.Date
-  public init(level: MadSDK.MadsSentryEvent.Level, message: Swift.String, exceptions: [MadSDK.MadsSentryException], tags: [Swift.String : Swift.String], extras: [Swift.String : Swift.String], timestamp: Foundation.Date)
-  public static func == (a: MadSDK.MadsSentryEvent, b: MadSDK.MadsSentryEvent) -> Swift.Bool
+  public let level: MadSDK::MadsSentryEvent.MadSDK::Level
+  public let message: Swift::String
+  public let exceptions: [MadSDK::MadsSentryException]
+  public let tags: [Swift::String : Swift::String]
+  public let extras: [Swift::String : Swift::String]
+  public let timestamp: Foundation::Date
+  public init(level: MadSDK::MadsSentryEvent.MadSDK::Level, message: Swift::String, exceptions: [MadSDK::MadsSentryException], tags: [Swift::String : Swift::String], extras: [Swift::String : Swift::String], timestamp: Foundation::Date)
+  public static func == (a: MadSDK::MadsSentryEvent, b: MadSDK::MadsSentryEvent) -> Swift::Bool
 }
-public struct MadsSentryException : Swift.Equatable {
-  public let type: Swift.String
-  public let value: Swift.String
-  public init(type: Swift.String, value: Swift.String)
-  public static func == (a: MadSDK.MadsSentryException, b: MadSDK.MadsSentryException) -> Swift.Bool
+public struct MadsSentryException : Swift::Equatable {
+  public let type: Swift::String
+  public let value: Swift::String
+  public init(type: Swift::String, value: Swift::String)
+  public static func == (a: MadSDK::MadsSentryException, b: MadSDK::MadsSentryException) -> Swift::Bool
 }
-extension MadSDK.InAppAd.Event.DismissType : Swift.Equatable {}
-extension MadSDK.InAppAd.Event.DismissType : Swift.Hashable {}
-extension MadSDK.InAppAd.Event.DismissType : Swift.RawRepresentable {}
-extension MadSDK.InAppAdLoadError : Swift.Equatable {}
-extension MadSDK.InAppAdLoadError : Swift.Hashable {}
-extension MadSDK.InlineAdLoadError : Swift.Equatable {}
-extension MadSDK.InlineAdLoadError : Swift.Hashable {}
-extension MadSDK.InlineAdFormatType.Banner : Swift.Hashable {}
-extension MadSDK.InlineAdFormatType.Banner : Swift.RawRepresentable {}
-extension MadSDK.NativeModalGrabberStyle : Swift.Equatable {}
-extension MadSDK.NativeModalGrabberStyle : Swift.Hashable {}
-extension MadSDK.NativeModalDismissReason : Swift.Equatable {}
-extension MadSDK.NativeModalDismissReason : Swift.Hashable {}
-extension MadSDK.MadsSentryEvent.Level : Swift.Hashable {}
+extension MadSDK::InAppAd.MadSDK::Event.MadSDK::DismissType : Swift::Equatable {}
+extension MadSDK::InAppAd.MadSDK::Event.MadSDK::DismissType : Swift::Hashable {}
+extension MadSDK::InAppAd.MadSDK::Event.MadSDK::DismissType : Swift::RawRepresentable {}
+extension MadSDK::InAppAdLoadError : Swift::Equatable {}
+extension MadSDK::InAppAdLoadError : Swift::Hashable {}
+extension MadSDK::InlineAdLoadError : Swift::Equatable {}
+extension MadSDK::InlineAdLoadError : Swift::Hashable {}
+extension MadSDK::InlineAdFormatType.MadSDK::Banner : Swift::Hashable {}
+extension MadSDK::InlineAdFormatType.MadSDK::Banner : Swift::RawRepresentable {}
+extension MadSDK::NativeModalGrabberStyle : Swift::Equatable {}
+extension MadSDK::NativeModalGrabberStyle : Swift::Hashable {}
+extension MadSDK::NativeModalDismissReason : Swift::Equatable {}
+extension MadSDK::NativeModalDismissReason : Swift::Hashable {}
+extension MadSDK::MadsSentryEvent.MadSDK::Level : Swift::Hashable {}

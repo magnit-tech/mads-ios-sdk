@@ -6,43 +6,43 @@
 	<dict>
 		<key>ios-arm64/MadSDK.framework/Assets.car</key>
 		<data>
-		F5cgjj8VMOpkvN5ASKBxrcm5t2Q=
+		5Czg9sHwuDpLIDuoY/+Mp8VVT+c=
 		</data>
 		<key>ios-arm64/MadSDK.framework/Headers/MadSDK-Swift.h</key>
 		<data>
-		TlDF2SWzG/E3Tx0dXFO12ecA7q4=
+		3TDvPdLZvrquV3KKXmdlIsnQJw0=
 		</data>
 		<key>ios-arm64/MadSDK.framework/Info.plist</key>
 		<data>
-		SrErfaSel9dpT0nNwDd93Gs4G7Y=
+		wRndNHD4508SYgGHxDkUJvAHDSU=
 		</data>
 		<key>ios-arm64/MadSDK.framework/MadSDK</key>
 		<data>
-		2emHPwx2r7hmvGpLfnrl+pPndx8=
+		BtK6O5rmJjrc28ywpUaZ21NP578=
 		</data>
 		<key>ios-arm64/MadSDK.framework/Modules/MadSDK.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo</key>
 		<data>
-		9HPwy4kUMcMrB9/vjJvgjavDKvY=
+		RSlJVeXkCjJY1xj4XicNl3PcuCI=
 		</data>
 		<key>ios-arm64/MadSDK.framework/Modules/MadSDK.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		3Ak8MJlVFWOLOpd3FYtMprLJWKM=
+		Lz6568diut53Ceo2S65NaS4HR9g=
 		</data>
 		<key>ios-arm64/MadSDK.framework/Modules/MadSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		ZMxOAkdA5A4LJehZh8Mx3yJo4QE=
+		/Orf5j+tzQ/77l+CW3eVabFj0yI=
 		</data>
 		<key>ios-arm64/MadSDK.framework/Modules/MadSDK.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		p5EBsmFQVfTDbKhZPrv6YsLsUkc=
+		klmQPLVWaVkp3HKpJBv8U0V2s5U=
 		</data>
 		<key>ios-arm64/MadSDK.framework/Modules/MadSDK.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		SbOfne8t2s7Ky0SuWO+4OJSJA5I=
+		UviNdytowTL9bvjq94a52/iHPD0=
 		</data>
 		<key>ios-arm64/MadSDK.framework/Modules/module.modulemap</key>
 		<data>
-		EANV2J1E1fsSqXZ57juJfYohWxw=
+		IImPsQ6KqDBVaotO5LifFRu1m+4=
 		</data>
 		<key>ios-arm64/MadSDK.framework/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -50,63 +50,63 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/Assets.car</key>
 		<data>
-		GPwtn2eYgWXSTp87qnwtuK4Y+Fg=
+		kDX09QfVnsOorxnGYOJXJ2mTSyQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/Headers/MadSDK-Swift.h</key>
 		<data>
-		6PZpInsnzpPMra6E5/h65T4dIEM=
+		F5BQSG+7lZwFqMtCwCFEMDmfTpY=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/Info.plist</key>
 		<data>
-		nAifE4jBDC1m7mFMzofmgGA2TZY=
+		YsCveicFYwwDHyo2QIwSVv51j+E=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/MadSDK</key>
 		<data>
-		D1e1zoWRkzAtTXDl9IvvQMy1QZA=
+		Kk9W7jIJbCPzJxH8GLNqloPwNTM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/Modules/MadSDK.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		53TsQT7sOjyQjPhpLRgGaJUrOHc=
+		zIGHXGhVD4T5YAHLW8wF206bLSM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/Modules/MadSDK.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		1EeivUvqKZheze75GaDDYLDwraw=
+		SDH/EGhBtVWjgRqBzPu6h5u5nJI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/Modules/MadSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		ax8jeJhU4ML8Jgy7zNO8K5xy7pk=
+		XMD3Dda3a+5R2kADPu+DCDm/3iA=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/Modules/MadSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		cP5zmUnr8pWhRCZvjv9GZIRke1k=
+		8rjnGUoexNpgxwj+3Chhg1TjaUE=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/Modules/MadSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		YmNgWfDPM/Q0Kcix8M/DVEKADHg=
+		h1se4gkFCMoxcHnEAJnqmWOhDuw=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/Modules/MadSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		dA8JuMX7vTX7Jgu8Ix5n2w7KeyQ=
+		3A/lCcONwFckikZT7rfbwx7PHLQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/Modules/MadSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		ax8jeJhU4ML8Jgy7zNO8K5xy7pk=
+		XMD3Dda3a+5R2kADPu+DCDm/3iA=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/Modules/MadSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		XXKrkn9sXpYMqQscCbS8f+BFHqw=
+		Xxr+oE+06JMzSt0gmiTUKuvqxOg=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/Modules/MadSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		MAs8pgKWtk4+dU13lY+T9IXa8BM=
+		eS3WqcaR+HB1Uay8QnbGVxoo+Es=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/Modules/MadSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		psOd5CG2YkyTDHvy2XNpbjnHezg=
+		2TLUHmgbjqM5EW6hOjptyCqFcSY=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/Modules/module.modulemap</key>
 		<data>
-		EANV2J1E1fsSqXZ57juJfYohWxw=
+		IImPsQ6KqDBVaotO5LifFRu1m+4=
 		</data>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -119,70 +119,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			DGo8WcnR/yJZm+Q0Nl2Uq/5G44tDQf2m3RJ3tt5buMg=
+			d75GGT36CCOSEnoRMYXzVeMPAwYnZE7Gn3LKtxbR7xI=
 			</data>
 		</dict>
 		<key>ios-arm64/MadSDK.framework/Headers/MadSDK-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			s8HHexkFwQDvs2Jv4l/+0JKMyp+0Lmmo0TKDRpnEwFs=
+			FEzjzC3I60mA+988ahXDUBzVbg26ol1d8pP+563Cg3Y=
 			</data>
 		</dict>
 		<key>ios-arm64/MadSDK.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			bGkNthr38zXDqN7hKDz9ZiZjrkCAvkOJnuVe+Nh5r5s=
+			EYxRpSRI9374/VTJzK/R5siO9zq5GU8m+kpTbZfOzNs=
 			</data>
 		</dict>
 		<key>ios-arm64/MadSDK.framework/MadSDK</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hmhHLLG758+N9UULgDaf0BTsGT+FAWyeR/Cz/Z13WkA=
+			zf2ss56Bavqk8bQM8goyOUfF3BQiVb3xVC5qTfJTnYI=
 			</data>
 		</dict>
 		<key>ios-arm64/MadSDK.framework/Modules/MadSDK.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wxwTzgTTq0i2QMiSKFjm4b1tB0feLMSCoJRzvKI5Y1U=
+			6olMvNlMsWFNy6OYnJ8abj9pHmQtpbs9AznFB4dxXlg=
 			</data>
 		</dict>
 		<key>ios-arm64/MadSDK.framework/Modules/MadSDK.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kMEW/O6aQ9jeTVGulvvEHflHhFnX3VQ2p6Z932aS2Xo=
+			RK36gxqOWcsJGrmbVefy6TGwdGey8uo2ID2OWbaMuo4=
 			</data>
 		</dict>
 		<key>ios-arm64/MadSDK.framework/Modules/MadSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VwbPncZDw7SLv4YDB8BrP/cHI5X2wFs+zT5ypBNzl6w=
+			4IgQtr/E41ZKGgbo/pHmw37+Nii5fjfugYeJ5E279OA=
 			</data>
 		</dict>
 		<key>ios-arm64/MadSDK.framework/Modules/MadSDK.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			0M299a6TQCLINSGGHsgoY91I9Z3iXPO0DodK7ad2MmQ=
+			+FN5JOcCdE4ADlarE8zyuZOjlCwYzpFm0tfwSPXGTwU=
 			</data>
 		</dict>
 		<key>ios-arm64/MadSDK.framework/Modules/MadSDK.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			CLl+oXGSjDAI8Sn0HrgvZtogPGL7OtMU2XR3KHDC9Rk=
+			0CeCS0odZWPrMRsbaI/Drg8vj0v+RI0fa/UXmn3wmj4=
 			</data>
 		</dict>
 		<key>ios-arm64/MadSDK.framework/Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/D/ZwrCaTc4zcUzZibXLYUxsVrScYF05OqqIYIfVt4o=
+			mSAcWeHL7Re1ZKAy28Ztgn/5r/q40K7TP9mXXpzqM4A=
 			</data>
 		</dict>
 		<key>ios-arm64/MadSDK.framework/PrivacyInfo.xcprivacy</key>
@@ -196,105 +196,105 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			A7akASqK5t0PYlKbu9Gy/f5KfRlO2iGMqxymswW7Kks=
+			YR4ELrKBiLGD6eM3bdc6QutWu+l3aQFziogbcsAG/Vs=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/Headers/MadSDK-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			nPlsNm/wSZ/pPIjp+pe1F6Kcq8DL//v0QdcFixPxXHo=
+			ze1jx9E9tFgXlz21jHXhn4gmNc77FwtBJtxa7+BJsn4=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UBCHWyayzDnarR4kFEmfUSPM2fxNY3onDGIVjF1saMQ=
+			NK2mbST8IA8ev4sKVZGOdXNJ5B/3dGIInkPIgu8yLCk=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/MadSDK</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			SL3bIE43H9RIKSMHbxOY3EZ4fb80P33X4JboLX55rIk=
+			/3Ni+2074e7bwanNO/KaOH7OW9xb02i2RMsSNk/GW6o=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/Modules/MadSDK.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			OCBYavj6WK9C+kF8bhaysiwEdj9bHuwtzXul9wS+0d4=
+			Ue7MP2Jomo9oPTyf+RNmu9hf1Im+qICbC/iBQvmU+wU=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/Modules/MadSDK.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			a7w+6pQhXpQiIG7TaOKcx6N2pD2WUMLCbuVn+oFO6xg=
+			zBtBSEX63+P9OG9BjQGzGxrC+I6BSuWJFw+2uPCkyGA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/Modules/MadSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KcLGTD11iMHxngrN/V/fAVoHIZvcsXn0ZtkttFzRuLc=
+			uxnzU2TD6X5RAn5ChRhUIKjHfsoK9Vg1Rbf0Y9+oFsA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/Modules/MadSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UeO4kMhz3X3wzRsMWJz2Sllg13O2mos5UWCR1WbxcrM=
+			qCOJoxxWLUG2Ss1iONbgQGHS8ehgIt3LhUddJvJ/xIE=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/Modules/MadSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GUQJgDr/qUCX1Am/0MPXJCajxTRppHDXTjoeWDjzl3A=
+			n9cjbqUo4qHJWRfc22E5hMn0WbXswac4zbR3+lFu++Y=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/Modules/MadSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			AiEExpCWIcugbCRSBNX47JWjcf0ZgKK2O9EEjJdGoLY=
+			ZEyfQj6nNPYttckfkNA7YRKlMWAr7Jco1SVHxYNJIUA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/Modules/MadSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KcLGTD11iMHxngrN/V/fAVoHIZvcsXn0ZtkttFzRuLc=
+			uxnzU2TD6X5RAn5ChRhUIKjHfsoK9Vg1Rbf0Y9+oFsA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/Modules/MadSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Zcy0ZV+EqWySSzRyzRSCwinZNEz8L9DnsSaVYrb6UJs=
+			7IT/CxMZSwP1GbsizBMVWBwo3DxXy9Yc2YB5gHY6BEA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/Modules/MadSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			DwHSer0jt7sGX3ujNJs3aXevGughDscLD+neZybFzMI=
+			GCiFPmwvJJvalqq/qz5qI37cdhl5KYImcXfyKdds314=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/Modules/MadSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/zc9mJPE0N3GQtoY5DgN2SErQSI5iH18/QjQ07F/UXA=
+			HK86Xg7JLVtZQBg0vTMwU7SibSZqbuYDQyuZCmQzU2s=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/D/ZwrCaTc4zcUzZibXLYUxsVrScYF05OqqIYIfVt4o=
+			mSAcWeHL7Re1ZKAy28Ztgn/5r/q40K7TP9mXXpzqM4A=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/MadSDK.framework/PrivacyInfo.xcprivacy</key>
